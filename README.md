@@ -1,7 +1,7 @@
 
 ![Fern Blogger template]([[https://example.com "Puppy sleeping"](https://raw.githubusercontent.com/LayoutsHub/fern-blogger-template/refs/heads/main/fern.webp)](https://raw.githubusercontent.com/LayoutsHub/fern-blogger-template/refs/heads/main/fern.webp))
 
-
+![Fern Blogger Template]([[https://vishalchopra666.blogspot.com](https://raw.githubusercontent.com/LayoutsHub/fern-blogger-template/refs/heads/main/fern.webp) "Fern Blogger Template"](https://raw.githubusercontent.com/LayoutsHub/fern-blogger-template/refs/heads/main/fern.webp))
 
 # Fern — Blogger Theme
 

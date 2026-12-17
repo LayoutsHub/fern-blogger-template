@@ -1,5 +1,5 @@
 
-![A cute puppy](https://example.com "Puppy sleeping")
+![Fern Blogger template]([[https://example.com "Puppy sleeping"](https://raw.githubusercontent.com/LayoutsHub/fern-blogger-template/refs/heads/main/fern.webp)](https://raw.githubusercontent.com/LayoutsHub/fern-blogger-template/refs/heads/main/fern.webp))
 
 
 
@@ -36,6 +36,7 @@ If posts ever render blank: define all includes / re-add the **Blog Posts** gadg
 
 - Fonts: Inter, JetBrains Mono, Caveat (Google Fonts)
 - Read time is approximate (~200 wpm) and degrades gracefully if JS is off
+
 - Built on the hardened starter kit in `theme-starter-kit/` (boilerplate + workflow + prompt)
 
 ## Credits
